@@ -1,0 +1,25 @@
+[project]
+name = "aws-lambda"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.18.4",
+    "authlib>=1.6.9",
+    "boto3>=1.42.74",
+    "email-validator>=2.3.0",
+    "fastapi>=0.135.2",
+    "httpx>=0.28.1",
+    "itsdangerous>=2.2.0",
+    "mangum>=0.21.0",
+    "passlib[bcrypt]>=1.7.4",
+    "psycopg2-binary>=2.9.11",
+    "pydantic-settings>=2.13.1",
+    "pyjwt>=2.12.1",
+    "python-dotenv>=1.2.2",
+    "python-multipart>=0.0.22",
+    "sqlalchemy>=2.0.48",
+    "uvicorn[standard]>=0.42.0",
+    "watchtower>=3.4.0",
+]
